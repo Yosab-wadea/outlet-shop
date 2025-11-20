@@ -115,5 +115,3 @@ function Home({ branch, products, addToCart }){
     </div>
   );
 }
-
-# truncated for brevity in this cell (full code was written to file)
